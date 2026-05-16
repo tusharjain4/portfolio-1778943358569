@@ -1,0 +1,109 @@
+{
+  "name": "Pooja R. Sonar",
+  "role": "Software Developer",
+  "tagline": "Full-Stack Software Developer with expertise in real-time systems, AI integration, and scalable web application development.",
+  "about": "Pooja Sonar is a dedicated Full-Stack Software Developer with a proven ability to build robust full-stack web applications and high-performance real-time systems. Proficient in modern web technologies including MERN, Next.js, React, and Node.js, she possesses hands-on experience in architecting scalable telemetry systems, integrating cutting-edge AI models via Gemini's API, and crafting intuitive user interfaces. Her technical proficiencies encompass real-time communication protocols (Socket.IO, MQTT, RabbitMQ), secure authentication mechanisms, and cloud platforms such as Azure Cosmos DB. Through a blend of internships and impactful projects, Pooja consistently delivers efficient, innovative, and reliable technical solutions.",
+  "experience": 0.9,
+  "currentRole": "Software Developer at InnoFarms.AI (Starting Aug 2025)",
+  "highlights": [
+    "Architected real-time telemetry (10K+ readings/min) with 99.9% uptime using Cosmos DB change feed and Node.js.",
+    "Integrated Socket.IO WebSockets and MQTT to serve 500+ farms with <100ms UI latency.",
+    "Developed an AI-powered, gamified coding preparation platform (AccessAI) using Gemini's API.",
+    "Built a full-fledged backend clone of Chess.com on MERN stack with real-time Socket.IO gameplay synchronization.",
+    "Implemented RabbitMQ message-driven flows for service decoupling and enhanced reliability in asynchronous tasks.",
+    "Secured 3rd place in Hackathon organized by GDSC ADGITM.",
+    "Represented as Goa State Chess Player."
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "C++",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Core CS",
+      "skills": [
+        "Data Structures & Algorithms",
+        "Object-Oriented Programming"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "skills": [
+        "React",
+        "Next.js",
+        "Redux",
+        "Tailwind CSS",
+        "MUI"
+      ]
+    },
+    {
+      "name": "Backend",
+      "skills": [
+        "Node.js",
+        "Express",
+        "Java",
+        "Spring",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Realtime",
+      "skills": [
+        "WebSockets",
+        "Socket.IO",
+        "MQTT",
+        "SSE",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "skills": [
+        "Azure (Container Apps, Cosmos DB)",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Tools",
+      "skills": [
+        "Git/GitHub",
+        "Postman"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AccessAI - CodeQuest (MERN)",
+      "description": "Developed an innovative AI-powered, gamified coding preparation platform designed to facilitate user learning of various programming languages. The platform offers comprehensive support for Solidity, JavaScript, CSS, React, and other frameworks, delivering engaging educational content, challenging coding exercises, and AI-driven assistance powered by Gemini's API.",
+      "tech": [
+        "MERN (MongoDB, Express, React, Node.js)",
+        "Gemini's API",
+        "Solidity",
+        "JavaScript",
+        "CSS",
+        "React"
+      ]
+    },
+    {
+      "name": "Chess.com Backend Clone (MERN)",
+      "description": "Engineered a robust backend clone of Chess.com using the MERN stack, meticulously replicating core chess gameplay mechanics. Leveraged Socket.IO WebSockets, incorporating advanced features like rooms, namespaces, heartbeats, and reconnection handling, to ensure seamless real-time synchronization of game moves, clocks, and match events such as resignations or draws. Developed secure and scalable RESTful Express APIs for managing user profiles, game states, move histories, and sessions, with stringent security protocols including JWT authentication (access and refresh tokens), Role-Based Access Control (RBAC), rate limiting, and comprehensive CORS policies.",
+      "tech": [
+        "MERN (MongoDB, Express, React, Node.js)",
+        "Socket.IO",
+        "JWT",
+        "REST APIs"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "poojasonar671@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/poojasonar",
+    "github": "https://github.com/poojasonar"
+  }
+}
